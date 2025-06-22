@@ -1,4 +1,4 @@
-* The purpose of this document is to prove that I can be a **reliably strong-asset** for any job and company that I apply to.
+* The purpose of this document is to prove that I can be a **reliable, unregrettable hiring-decision as well as a strong-asset** for any job and company that I currently or plan to work at.
 
 * For every single one of the commitments below that I fail to fulfill, I agree to pay up to **\$5,000**—distributed between my recruiter(s), manager(s), and/or directly toward company revenue—. The specific amount will depend on four factors:
 
