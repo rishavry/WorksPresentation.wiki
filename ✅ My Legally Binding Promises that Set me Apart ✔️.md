@@ -13,16 +13,18 @@
 
 * To further show that I **won't** let my own **self-interests** come at the **expense of the company**, for every **three unfulfilled promises**, I will **share the two pages referenced above** with my current employer—unless they already track it themselves— so that they can have a **transparent view** of both the **strengths and shortcomings** of my contributions, and make an **informed decision** about continuing my **employment**. This point **itself counts** as a **legally-binding promise** that I would sign.
 
-
 * While highly unlikely, if I request a **significant or unreasonable adjustment** to any of the points below, I agree to pay up to **\$5,000** for it. Such adjustments will only be honored if mutually agreed upon by the employer.
 
 * All terms below are open to **good-faith negotiation** if any clarification or modification is desired.
 
+<br/>
+
 ---
 
-### The Promises, *Within Reason*, That I Am Willing to Sign for In a Legally-Binding Contract
+# The Promises, *Within Reason*, That I Am Willing to Sign for In a Legally-Binding Contract
 
 * All of my contributions to the company will meet or exceed established company objectives.
+
 * I will score **at least 95%** on any timed assessment testing technologies, frameworks, libraries, or skills listed on my LinkedIn/resume/portfolio, including comparable tools not explicitly listed. Reasonable access to the internet must be allowed during such assessments.
 * Depending on job duration, I will either:
 
