@@ -1,0 +1,71 @@
+* The purpose of this document is to prove that I can be a **reliably strong-asset** for any job and company that I apply to.
+
+* For every single one of the commitments below that I fail to fulfill, I agree to pay up to **\$5,000**—distributed between my recruiter(s), manager(s), and/or directly toward company revenue—. The specific amount will depend on four factors:
+
+  1. **The importance of the failed task** — the more important it was, the more I will pay.
+  2. **The difficulty level of the failed task** — the more easily preventable it was, the more I will pay.
+  3. **The extent of my failure** — the more substantial the failure, the greater the penalty.
+  4. **The company's valuation of me as an employee** — the more the company values me, the more flexibility and leniency I may be afforded.
+
+If I do not have the full funds available at the time of the penalty, I will pay what I can immediately and use my personal property if necessary. Any remaining balance will be paid in the near future at a **0% interest-rate**.
+
+* For full transparency to any current or future employer, any unfulfilled commitments will be documented in the following page:
+[Legally Binding Commitments That I Did Not Fulfill](https://github.com/rishavry/WorksPresentation/wiki/Legally-Binding-Commitments-That-I-Did-Not-Fulfill)
+
+* While highly unlikely, if I request a **significant or unreasonable adjustment** to any of the points below, I agree to pay up to **\$5,000** for it. Such adjustments will only be honored if mutually agreed upon by the employer.
+
+* All terms are open to **good-faith negotiation** if any clarification or modification is desired.
+
+---
+
+### The Commitments I Am Willing to Sign for In a Legally-Binding Contract, *Within Reason*
+
+* All of my contributions to the company will meet or exceed established company objectives.
+* I will score **at least 95%** on any timed assessment testing technologies, frameworks, libraries, or skills listed on my LinkedIn/resume/portfolio, including comparable tools not explicitly listed. Reasonable access to the internet must be allowed during such assessments.
+* Depending on job duration, I will either:
+
+  → Work for **half-pay for the first 24 paid hours**, or
+
+  → Perform **more duties than is asked of the job** for the first 48 paid hours.
+
+* Depending on the job duration, if the position pays over **\$35/hour**, I will accept only **\$35/hour for the first 80 paid hours**.
+
+* I commit to working at the company for **at least one year**, assuming compensation and role responsibilities remain reasonable. If I resign, I will provide **three weeks' notice** instead of the standard two.
+
+* I will maintain **complete honesty and open communication**, notifying leadership of any relevant work-related developments and never ghosting any relevant correspondence.
+
+* I am willing to work overtime and cover for colleagues during illness or vacation.
+
+* I will leave **positive reviews** of the company and job on platforms like LinkedIn, Indeed, Yelp, Google, etc., and share praise directly with stakeholders—even in ways that realistically embellish the positives.
+
+* I will not seek or accept employment with any of the **major competitors** of the company.
+
+* I will mentor colleagues in areas where I have demonstrable expertise.
+
+* I will maintain a professional reputation that reflects positively on both myself and the company.
+
+* I commit to using **zero sick days**.
+
+* I will always provide thoughtful input on any assignment, particularly if I believe an assignment may be counterproductive to the company’s goals.
+
+* If terminated, I will assist in locating and recommending a **highly qualified replacement** who can genuinely meet or exceed performance expectations.
+
+* I will refer strong candidates—vetted by me personally—for any relevant open roles within the company.
+
+* I will proactively identify opportunities to <b>improve workflows</b>, <b>reduce inefficiencies</b>, or <b>optimize processes</b>—even when not explicitly asked to do so.<br>
+
+* I am willing to represent the company in <b>external communications</b> (e.g., conferences, meetups, panels, etc.) when <b>reasonably appropriate</b> and aligned with my skills.<br>
+
+* I will <b>incorporate any constructive criticism</b> into my work without defensiveness.
+
+* I will complete all assigned work <b>by or before deadline</b> unless otherwise discussed—and will <b>flag any potential delays</b> well in advance.<br>
+
+* I will make myself available for <b>urgent matters outside of standard work hours</b>, if and when the situation reasonably demands it.<br>
+
+* I am open to <b>skill development beyond my current role</b>, if it helps fill a gap or strengthen the team's capabilities.<br>
+
+* I will refrain from participating in <b>gossip</b>, <b>internal politics</b>, or any behavior that detracts from a <b>healthy, professional workplace culture</b>.<br>
+
+* I will <b>consistently document my work</b> to ensure <b>team continuity and transparency</b>, especially for collaborative or long-term projects.
+
+---
