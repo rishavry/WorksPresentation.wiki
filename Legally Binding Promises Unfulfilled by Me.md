@@ -1,6 +1,6 @@
-* There were 0 so far, **touch wood**!
+* There have been 0 so far, **touch wood**!
 
-* The following items are listed in chronological order from earliest (top) to latest (bottom)
+* The following items are listed in chronological order from earliest (top) to latest (bottom).
 
 ## #1 (06.21.2025 @ 06:51PM)
 

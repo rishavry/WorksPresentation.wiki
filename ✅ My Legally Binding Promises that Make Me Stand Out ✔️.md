@@ -1,24 +1,26 @@
 * The purpose of this document is to prove that I can be a **reliable, unregrettable hiring-decision as well as a strong-asset** for any job and company that I currently or plan to work at.
 
-* For every single one of the commitments below that I fail to fulfill, I agree to pay up to **\$5,000**—distributed between my recruiter(s), manager(s), and/or directly toward company revenue—. The specific amount will depend on four factors:
+* For every single one of the promises below that I fail to fulfill, I agree to pay up to **\$5,000**—distributed between my recruiter(s), manager(s), and/or directly toward company revenue—. The specific amount will depend on four factors:
 
   1. **The importance of the failed task** — the more important it was, the more I will pay.
   2. **The difficulty level of the failed task** — the more easily preventable it was, the more I will pay.
   3. **The extent of my failure** — the more substantial the failure, the greater the penalty.
   4. **The company's valuation of me as an employee** — the more the company values me, the more flexibility and leniency I may be afforded.
 
-If I do not have the full funds available at the time of the penalty, I will pay what I can immediately and use my personal property if necessary. Any remaining balance will be paid in the near future at a **0% interest-rate**.
+  If I do not have the full funds available at the time of the penalty, I will pay what I can immediately and use my personal property if necessary. Any remaining balance will be paid in the near future at a **0% interest-rate**.
 
-* For full transparency to any current or future employer, any unfulfilled commitments will be documented in the following page:
-[Legally Binding Commitments That I Did Not Fulfill](https://github.com/rishavry/WorksPresentation/wiki/Legally-Binding-Commitments-That-I-Did-Not-Fulfill)
+* For full transparency to any current or future employer, any unfulfilled promises will be documented in the following page: [Legally Binding Promises Unfulfilled by Me](https://github.com/rishavry/WorksPresentation/wiki/Legally-Binding-Promises-Unfulfilled-by-Me). Furthermore, any noteworthy fulfilled promises will be documented in the following page: [Noteworthy Legally Binding Promises Fulfilled by Me](https://github.com/rishavry/WorksPresentation/wiki/Noteworthy-Legally-Binding-Promises-Fulfilled-by-Me).
+
+* To further show that I **won't** let my own **self-interests** come at the **expense of the company**, for every **three unfulfilled promises**, I will **share the two pages referenced above** with my current employer—unless they already track it themselves— so that they can have a **transparent view** of both the **strengths and shortcomings** of my contributions, and make an **informed decision** about continuing my **employment**. This point **itself counts** as a **legally-binding promise** that I would sign.
+
 
 * While highly unlikely, if I request a **significant or unreasonable adjustment** to any of the points below, I agree to pay up to **\$5,000** for it. Such adjustments will only be honored if mutually agreed upon by the employer.
 
-* All terms are open to **good-faith negotiation** if any clarification or modification is desired.
+* All terms below are open to **good-faith negotiation** if any clarification or modification is desired.
 
 ---
 
-### The Commitments I Am Willing to Sign for In a Legally-Binding Contract, *Within Reason*
+### The Promises, *Within Reason*, That I Am Willing to Sign for In a Legally-Binding Contract
 
 * All of my contributions to the company will meet or exceed established company objectives.
 * I will score **at least 95%** on any timed assessment testing technologies, frameworks, libraries, or skills listed on my LinkedIn/resume/portfolio, including comparable tools not explicitly listed. Reasonable access to the internet must be allowed during such assessments.
@@ -44,7 +46,7 @@ If I do not have the full funds available at the time of the penalty, I will pay
 
 * I will maintain a professional reputation that reflects positively on both myself and the company.
 
-* I commit to using **zero sick days**.
+* I promise to use **zero sick days**.
 
 * I will always provide thoughtful input on any assignment, particularly if I believe an assignment may be counterproductive to the company’s goals.
 
