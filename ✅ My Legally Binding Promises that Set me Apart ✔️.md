@@ -25,7 +25,8 @@
 
 * All of my contributions to the company will meet or exceed established company objectives.
 
-* I will score **at least 95%** on any timed assessment testing technologies, frameworks, libraries, or skills listed on my LinkedIn/resume/portfolio, including comparable tools not explicitly listed. Reasonable access to the internet must be allowed during such assessments.
+* I will score **at least 95%** on any screening take-home assignment that tests technologies, frameworks, libraries, or skills listed on my LinkedIn/resume/portfolio, including comparable ones not explicitly listed. When finished with the assignment, I'll be able to clearly communicate a comprehensive explanation as to the steps I took to complete it.
+
 * Depending on job duration, I will either:
 
   → Work for **half-pay for the first 24 paid hours**, or
