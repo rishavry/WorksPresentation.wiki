@@ -8,12 +8,14 @@
   4. **The company's valuation of me as an employee** — the more the company values me, the more flexibility and leniency I may be afforded.
 
   If I do not have the full funds available at the time of the penalty, I will pay what I can immediately and use my personal property if necessary. Any remaining balance will be paid in the near future at a **0% interest-rate**.
+  This point **itself counts** as a **legally-binding promise** that I would sign.
 
-* For full transparency to any current or future employer, any unfulfilled promises will be documented in the following page: [Legally Binding Promises Unfulfilled by Me](https://github.com/rishavry/WorksPresentation/wiki/Legally-Binding-Promises-Unfulfilled-by-Me). Furthermore, any noteworthy fulfilled promises will be documented in the following page: [Noteworthy Legally Binding Promises Fulfilled by Me](https://github.com/rishavry/WorksPresentation/wiki/Noteworthy-Legally-Binding-Promises-Fulfilled-by-Me).
+* For full transparency to any current or future employer, any unfulfilled promises will be documented in the following page: [Legally Binding Promises Unfulfilled by Me](https://github.com/rishavry/WorksPresentation/wiki/Legally-Binding-Promises-Unfulfilled-by-Me). Furthermore, any noteworthy fulfilled promises will be documented in the following page: [Noteworthy Legally Binding Promises Fulfilled by Me](https://github.com/rishavry/WorksPresentation/wiki/Noteworthy-Legally-Binding-Promises-Fulfilled-by-Me). This point **itself counts** as a **legally-binding promise** that I would sign.
 
 * To further show that I **won't** let my own **self-interests** come at the **expense of the company**, for every **three unfulfilled promises**, I will **share the two pages referenced above** with my current employer—unless they already track it themselves— so that they can have a **transparent view** of both the **strengths and shortcomings** of my contributions, and make an **informed decision** about continuing my **employment**. This point **itself counts** as a **legally-binding promise** that I would sign.
 
 * While highly unlikely, if I request a **significant or unreasonable adjustment** to any of the points below, I agree to pay up to **\$5,000** for it. Such adjustments will only be honored if mutually agreed upon by the employer.
+This point **itself counts** as a **legally-binding promise** that I would sign.
 
 * All terms below are open to **good-faith negotiation** if any clarification or modification is desired.
 
