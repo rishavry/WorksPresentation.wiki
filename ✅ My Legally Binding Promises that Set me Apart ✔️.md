@@ -63,7 +63,7 @@
 
 * I will <b>incorporate any constructive criticism</b> into my work without defensiveness.
 
-* I will complete all assigned work <b>by or before deadline</b> unless otherwise discussed—and will <b>flag any potential delays</b> well in advance.<br>
+* I will complete all assigned work <b>much before the deadline</b> and will <b>flag any potential delays</b> well in advance.<br>
 
 * I will make myself available for <b>urgent matters outside of standard work hours</b>, if and when the situation reasonably demands it.<br>
 
@@ -73,4 +73,7 @@
 
 * I will <b>consistently document my work</b> to ensure <b>team continuity and transparency</b>, especially for collaborative or long-term projects.
 
+* Wherever **applicable**, I will always ask for **permission instead of forgiveness**, even in instances where asking for forgiveness is **easier**.
+
+* In the extremely rare scenario that **I'm completely unable**, for whatever reason, to accomplish a specific job-related task, I will either **pay a qualified co-worker to do it**--if they are willing and able to-- or I'll add a **job-posting on Linkedin/Indeed** where I will choose the **most qualified candidate** and pay them **part of my salary** to accomplish that specific task. This will be reliable given the **massive abundance** of **skilled but unemployed software engineers** out there right now, leading to the ability to **quickly find people** to do those **tasks successfully**.
 ---
