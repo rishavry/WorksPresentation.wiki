@@ -26,7 +26,7 @@
 * All of my contributions to the company will meet or exceed established company objectives.
 
 * I will score **at least 95%** on any screening take-home assignment that tests technologies, frameworks, libraries, or skills listed on my LinkedIn/resume/portfolio, including comparable ones not explicitly listed. When finished with the assignment, I'll be able to clearly communicate a comprehensive explanation as to the steps I took to complete it.
-The screening take-home assignment a relevant designated task, a current task that would've been assigned to me if I was a software engineer in that company that same day, or a past task that would've been assigned to me if I was a software engineer there in the past. If the assignment requires manual scoring, I'm willing to pay up to $300 to whoever is willing and able to score my assignment without bias, if there aren't any designated scorers already.
+The screening take-home assignment could be a relevant designated task, a current task that would've been assigned to me if I was a software engineer of that company that same day, or a past task that would've been assigned to me if I was a software engineer of that company in the past. If the assignment requires manual scoring, I'm willing to pay up to $300 to whoever is willing and able to score my assignment without bias, if there aren't any designated scorers already.
 
 * Depending on job duration, I will either:
 
