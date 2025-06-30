@@ -1,6 +1,6 @@
 * The purpose of this document is to prove that I can be a **reliable, unregrettable hiring-decision as well as a strong-asset** for any job and company that I work at. **Most** employees and candidates **won't sign their signature** to all these promises in a **contract** whose **violations** can each be **subject to substantial penalties**, but I'm not like most.
 
-* For every single one of the promises below that I fail to fulfill, I agree to pay up to **\$5,000**—distributed between my recruiter(s), manager(s), and/or directly toward company revenue—. The specific amount will depend on four factors:
+* For every single one of the promises below that I fail to fulfill, I am legally obligated to pay up to **\$5,000**—distributed between my recruiter(s), manager(s), and/or directly toward company revenue—. The specific amount will depend on four factors:
 
   1. **The importance of the failed task** — the more important it was, the more I will pay.
   2. **The difficulty level of the failed task** — the more easily preventable it was, the more I will pay.
