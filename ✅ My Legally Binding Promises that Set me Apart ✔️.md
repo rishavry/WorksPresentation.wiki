@@ -27,8 +27,7 @@ This point **itself counts** as a **legally-binding promise** that I would sign.
 
 * All of my contributions to the company will meet or exceed established company objectives.
 
-* I will score **at least 95%** on any screening take-home assignment that tests technologies, frameworks, libraries, or skills listed on my LinkedIn/resume/portfolio, including comparable ones not explicitly listed. When finished with the assignment, I'll be able to clearly communicate a comprehensive explanation as to the steps I took to complete it.
-The screening take-home assignment could be a relevant designated task, a current task that would've been assigned to me if I was a software engineer of that company that same day, or a past task that would've been assigned to me if I was a software engineer of that company in the past. If the assignment requires manual scoring, I'm willing to pay up to $300 to whoever is willing and able to score my assignment without bias, if there aren't any designated scorers already.
+* I will score **at least 95%** on any screening take-home assignment that tests technologies, frameworks, libraries, or skills listed on my LinkedIn/resume/portfolio, including comparable ones not explicitly listed. When finished with the assignment, I'll clearly communicate a comprehensive explanation about the steps I took to complete it. The screening take-home assignment could be a relevant designated task, a current task that would've been assigned to me if I was working at that company that same day, or a past task that would've been assigned to me if I worked at that company in the past. If the assignment requires manual scoring, I'm willing to pay up to $300 to whoever is willing and able to score my assignment without bias, if there aren't any designated scorers already.
 
 * Depending on job duration, I will either:
 
@@ -78,5 +77,6 @@ The screening take-home assignment could be a relevant designated task, a curren
 
 * Wherever **applicable**, I will always ask for **permission instead of forgiveness**, even in instances where asking for forgiveness is **easier**.
 
-* In the extremely rare scenario that **I'm completely unable**, for whatever reason, to accomplish a specific job-related task, I will either **pay a qualified co-worker to do it**--if they are willing and able to-- or I'll add a **job-posting on Linkedin/Indeed** where I will choose the **most qualified candidate** and pay them **part of my salary** to accomplish that specific task. This will be reliable given the **massive abundance** of **skilled but unemployed software engineers** out there right now, leading to the ability to **quickly find people** to do those **tasks successfully**.
+* In the extremely rare scenario that **I'm completely unable**, for whatever reason, to accomplish a specific job-related task, I will either **pay a qualified co-worker to do it**--if they are willing and able to-- or I'll add a **job-posting on Linkedin/Indeed** where I will choose the **most qualified candidate** and pay them **part of my salary** to accomplish that specific task. This will be reliable in industries like software-engineering, etc, where there is an influx of unemployed but skilled people ready to help.
+
 ---
