@@ -41,6 +41,8 @@ This point **itself counts** as a **legally-binding promise** that I would sign.
 
 * I will maintain **complete honesty and open communication**, notifying leadership of any relevant work-related developments and never ghosting any relevant correspondence.
 
+* I will respond to messages **as quickly as can be done** feasibly, and will ensure that my **communication is crystal-clear at all times**.
+
 * I am willing to work overtime and cover for colleagues during illness or vacation.
 
 * I will leave **positive reviews** of the company and job on platforms like LinkedIn, Indeed, Yelp, Google, etc., and share praise directly with stakeholders—even in ways that realistically embellish the positives.
