@@ -1,4 +1,4 @@
-These are the 10 companies that I didn’t work with, but I received an interview-invitation or offer from them. For the following jobs, I'm either waiting for the interview to occur, I declined their interview-invitation/offer, or I didn’t make it past the interview-stage.
+These are the 10 companies that I didn’t work with, but I received an interview-invitation or offer from them. For the following, I'm either waiting for the interview to occur, I declined the interview-invitation/offer, or I didn’t make it past the interview-stage.
 
 <br/>
 
